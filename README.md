@@ -1,21 +1,17 @@
-# LinKey 发布通道
+# LinKey · Windows 桌面版
 
-LinKey 是基于 [DeepTutor](https://github.com/HKUDS/DeepTutor)（Apache-2.0）内核的社区桌面发行版。本仓库仅用于承载 LinKey 的安装包与自动更新清单。
+## [下载最新版 LinKey-Setup.exe](https://github.com/zhanglaoweicn/linkey-release/releases/latest/download/LinKey-Setup.exe)
 
-## 下载（两种形态任选其一，均无需安装任何环境）
+**只需下载上方一个文件。** 安装包已包含 Python、Node.js 和教学所需的运行环境。无需手动下载 ZIP、更新程序、签名或源代码。
 
-在 [Releases](https://github.com/zhanglaoweicn/linkey-release/releases/latest) 页面：
+1. 在 Windows 10 / 11 x64 电脑上预留至少 5 GB 空间。系统需要 WebView2 和管理员安装权限。
+2. 双击安装，打开 LinKey，在设置里选择模型服务，填写自己的 API 密钥。
+3. 用一道不含个人信息的示例题体验对话解题、画图讲解和视频课件。在线推理、语音和插图可能消耗服务额度，请勿上传学生姓名、学校、联系方式或密钥。
 
-- **安装版** `LinKey_x.y.z_x64-setup.exe`：双击安装，覆盖升级自动保留数据，内置应用内自动更新（GitHub 直连优先，国内自动回退 gh-proxy.com 等镜像下载，minisign 签名校验通过后安装）
-- **免安装便携版** `LinKey-x.y.z-portable-win64.zip`：解压即用，数据在程序目录 `data\` 内，可放 U 盘随处运行；更新时下载新版 zip 并把旧目录 `data\` 拷入
-- `.sig` 文件为各产物对应的 minisign 签名（公钥内置于应用），供校验来源
+### 更新与校验
 
-系统要求：Windows 10 1809 (x64) 及以上。
+启动时程序会检查新版本，确认后自动下载并验证更新文件。运行环境有变化时会一并下载。请勿单独运行自动更新通道中的文件。
 
-## 自动更新（安装版）
+[查看版本说明和校验信息](https://github.com/zhanglaoweicn/linkey-release/releases/latest)。应用内更新使用 minisign 签名，与 Windows 发布者证书是两套机制。若来源或校验结果异常，请停止安装。
 
-应用启动后自动检查本仓库 `latest.json`，发现新版本弹窗询问，确认后经镜像加速下载、验签、静默安装并重启。便携版不做自动更新，按上述 zip 方式手动更新。
-
-## 安全
-
-所有产物以 minisign 签名（公钥内置于应用）。请勿从第三方渠道获取未签名的安装包。
+LinKey 基于 [DeepTutor](https://github.com/HKUDS/DeepTutor)（Apache-2.0）开发，是独立社区发行版，与 HKUDS / DeepTutor 官方无隶属关系。
